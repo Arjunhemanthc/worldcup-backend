@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\worldcup-api.props" />
+</Project>
